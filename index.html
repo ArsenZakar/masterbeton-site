@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MasterBeton.am — стяжка пола пневмонагнетателем в Ереване</title>
+  <meta name="description" content="MasterBeton.am — профессиональная механизированная стяжка пола пневмонагнетателем в Ереване. Квартиры, дома, склады, цеха." />
+  <meta name="theme-color" content="#111317" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="MasterBeton.am">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="44" height="44" viewBox="0 0 64 64">
+            <rect x="4" y="4" width="56" height="56" rx="14" fill="#F2B705"/>
+            <text x="32" y="42" text-anchor="middle"
+              font-family="Montserrat, Inter, Oswald, Arial, sans-serif"
+              font-size="28" font-weight="900" letter-spacing="1.5"
+              fill="#111317">MB</text>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">MasterBeton</span><span class="brand__tld">.am</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация">
+        <a href="#services" class="nav__link" data-i18n="nav_services">Услуги</a>
+        <a href="#equipment" class="nav__link" data-i18n="nav_equipment">Оборудование</a>
+        <a href="#video" class="nav__link" data-i18n="nav_video">Видео</a>
+        <a href="#process" class="nav__link" data-i18n="nav_process">Процесс</a>
+        <a href="#gallery" class="nav__link" data-i18n="nav_gallery">Фото</a>
+        <a href="#contacts" class="nav__link" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost" id="openRequestTop" type="button" data-i18n="cta_request">Оставить заявку</button>
+        <button class="lang" id="langToggle" type="button" aria-label="Switch language">
+          <span class="lang__pill" data-lang="ru">RU</span>
+          <span class="lang__pill" data-lang="am">AM</span>
+          <span class="lang__thumb" aria-hidden="true"></span>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile" id="mobileMenu" hidden>
+      <div class="container mobile__inner">
+        <a href="#services" class="mobile__link" data-i18n="nav_services">Услуги</a>
+        <a href="#equipment" class="mobile__link" data-i18n="nav_equipment">Оборудование</a>
+        <a href="#video" class="mobile__link" data-i18n="nav_video">Видео</a>
+        <a href="#process" class="mobile__link" data-i18n="nav_process">Процесс</a>
+        <a href="#gallery" class="mobile__link" data-i18n="nav_gallery">Фото</a>
+        <a href="#contacts" class="mobile__link" data-i18n="nav_contacts">Контакты</a>
+        <button class="btn btn--ghost mobile__cta" id="openRequestMobile" type="button" data-i18n="cta_request">Оставить заявку</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="kicker" data-i18n="hero_kicker">Пневмонагнетатель • Механизированная стяжка</p>
+          <h1 class="h1" data-i18n="hero_h1">Стяжка пола пневмонагнетателем в Ереване</h1>
+          <p class="lead" data-i18n="hero_lead">Быстро • Ровно • По технологии. Квартиры, дома, склады и цеха. Большие объёмы и понятные сроки.</p>
+
+          <div class="hero__chips">
+            <span class="chip" data-i18n="chip_1">Большие объёмы</span>
+            <span class="chip" data-i18n="chip_2">По уровню</span>
+            <span class="chip" data-i18n="chip_3">Реальные фото</span>
+          </div>
+
+          <div class="hero__cta">
+            <button class="btn btn--primary" id="openRequestHero" type="button" data-i18n="hero_btn1">Рассчитать стоимость</button>
+            <a class="btn btn--secondary" href="#video" data-i18n="hero_btn2">Смотреть видео</a>
+          </div>
+
+          <p class="note" data-i18n="hero_note">Телефон и WhatsApp добавите позже — кнопки можно быстро включить.</p>
+        </div>
+
+        <div class="hero__card">
+          <div class="card">
+            <h3 class="card__title" data-i18n="card_title">Быстрый расчёт</h3>
+            <p class="card__text" data-i18n="card_text">Оставьте заявку — рассчитаем стоимость по площади и толщине слоя.</p>
+            <button class="btn btn--primary btn--wide" id="openRequestCard" type="button" data-i18n="card_btn">Оставить заявку</button>
+            <p class="card__small" data-i18n="card_small">Пока без телефона — заявки можно получать на email.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__bar">
+        <div class="stat">
+          <div class="stat__n">1–2</div>
+          <div class="stat__t" data-i18n="stat_1">дня на объект (в среднем)</div>
+        </div>
+        <div class="stat">
+          <div class="stat__n">m²</div>
+          <div class="stat__t" data-i18n="stat_2">работаем с большими площадями</div>
+        </div>
+        <div class="stat">
+          <div class="stat__n">AM</div>
+          <div class="stat__t" data-i18n="stat_3">Ереван и область</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="services_h2">Наши услуги</h2>
+          <p class="sub" data-i18n="services_sub">Механизированная стяжка пола для жилых и промышленных объектов в Ереване.</p>
+        </div>
+
+        <div class="grid">
+          <article class="feature">
+            <h3 data-i18n="s1_title">Механизированная стяжка ЦПС</h3>
+            <p data-i18n="s1_text">Цементно-песчаная стяжка с подачей раствора пневмонагнетателем — быстро и равномерно.</p>
+          </article>
+          <article class="feature">
+            <h3 data-i18n="s2_title">Стяжка по маякам</h3>
+            <p data-i18n="s2_text">Точная геометрия по уровню и ровная поверхность под финишное покрытие.</p>
+          </article>
+          <article class="feature">
+            <h3 data-i18n="s3_title">Под тёплый пол</h3>
+            <p data-i18n="s3_text">Подготовка основания под водяные и электрические системы тёплого пола.</p>
+          </article>
+          <article class="feature">
+            <h3 data-i18n="s4_title">Склады и цеха</h3>
+            <p data-i18n="s4_text">Большие площади: склады, ангары, производственные помещения, коммерческие объекты.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="equipment">
+      <div class="container">
+        <div class="split">
+          <div class="split__media">
+            <figure class="photo">
+              <img src="assets/photo2.jpg" alt="Пневмонагнетатель" loading="lazy">
+            </figure>
+          </div>
+          <div class="split__content">
+            <h2 class="h2" data-i18n="eq_h2">Профессиональный пневмонагнетатель</h2>
+            <p class="sub" data-i18n="eq_sub">Раствор подаётся по шлангу прямо в зону работ — меньше переносов, стабильное качество слоя.</p>
+            <ul class="bullets">
+              <li data-i18n="eq_b1">Равномерная плотность смеси</li>
+              <li data-i18n="eq_b2">Высокая скорость выполнения</li>
+              <li data-i18n="eq_b3">Минимальные потери материала</li>
+              <li data-i18n="eq_b4">Стабильный результат по толщине</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="video">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="video_h2">Как работает пневмонагнетатель</h2>
+          <p class="sub" data-i18n="video_sub">Видео демонстрирует подачу раствора и процесс механизированной стяжки.</p>
+        </div>
+
+        <div class="videoGrid">
+          <div class="videoBox">
+            <iframe
+              src="https://www.youtube.com/embed/IZ2INCZii84"
+              title="Работа пневмонагнетателя"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+          <div class="videoSide">
+            <div class="miniTitle" data-i18n="video_side_title">Почему это важно</div>
+            <ul class="ticks">
+              <li data-i18n="video_t1">Видно реальное качество подачи смеси</li>
+              <li data-i18n="video_t2">Понятно, как быстро закрываются объёмы</li>
+              <li data-i18n="video_t3">Наглядно — без «обещаний на словах»</li>
+            </ul>
+            <button class="btn btn--primary btn--wide" id="openRequestVideo" type="button" data-i18n="video_btn">Хочу такой результат</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="proc_h2">Как мы работаем</h2>
+          <p class="sub" data-i18n="proc_sub">Понятный процесс — от заявки до сдачи готовой стяжки.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step"><span class="step__n">1</span><div><h3 data-i18n="p1_title">Заявка</h3><p data-i18n="p1_text">Оставляете заявку, уточняем площадь и задачу.</p></div></li>
+          <li class="step"><span class="step__n">2</span><div><h3 data-i18n="p2_title">Расчёт</h3><p data-i18n="p2_text">Считаем стоимость по площади и толщине слоя. При необходимости — выезд.</p></div></li>
+          <li class="step"><span class="step__n">3</span><div><h3 data-i18n="p3_title">Подготовка</h3><p data-i18n="p3_text">Готовим основание под стяжку по технологии.</p></div></li>
+          <li class="step"><span class="step__n">4</span><div><h3 data-i18n="p4_title">Подача и выравнивание</h3><p data-i18n="p4_text">Пневмонагнетатель подаёт смесь — выравниваем по маякам.</p></div></li>
+          <li class="step"><span class="step__n">5</span><div><h3 data-i18n="p5_title">Сдача</h3><p data-i18n="p5_text">Сдаём готовую стяжку и даём рекомендации по уходу/сушке.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="gal_h2">Фото техники и работ</h2>
+          <p class="sub" data-i18n="gal_sub">Реальные фотографии с объектов.</p>
+        </div>
+        <div class="gallery">
+          <button class="thumb" data-img="assets/photo1.jpg"><img src="assets/photo1.jpg" alt="Фото 1" loading="lazy"></button>
+          <button class="thumb" data-img="assets/photo2.jpg"><img src="assets/photo2.jpg" alt="Фото 2" loading="lazy"></button>
+          <button class="thumb" data-img="assets/photo3.jpg"><img src="assets/photo3.jpg" alt="Фото 3" loading="lazy"></button>
+          <button class="thumb" data-img="assets/photo4.jpg"><img src="assets/photo4.jpg" alt="Фото 4" loading="lazy"></button>
+          <button class="thumb" data-img="assets/photo5.jpg"><img src="assets/photo5.jpg" alt="Фото 5" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="contacts">
+      <div class="container">
+        <div class="split">
+          <div class="split__content">
+            <h2 class="h2" data-i18n="c_h2">Контакты</h2>
+            <p class="sub" data-i18n="c_sub">Телефон и WhatsApp добавите позже. Сейчас можно принимать заявки через форму.</p>
+            <div class="contactBox">
+              <div>
+                <div class="smallcap" data-i18n="c_citycap">Город</div>
+                <div class="big">Ереван</div>
+              </div>
+              <div>
+                <div class="smallcap" data-i18n="c_workcap">График</div>
+                <div class="big" data-i18n="c_work">Ежедневно 09:00–20:00</div>
+              </div>
+              <div class="contactBox__cta">
+                <button class="btn btn--primary btn--wide" id="openRequestContacts" type="button" data-i18n="cta_request">Оставить заявку</button>
+              </div>
+              <p class="muted" data-i18n="c_muted">Позже подключим WhatsApp: кнопка будет вести сразу в чат.</p>
+            </div>
+          </div>
+
+          <div class="split__media">
+            <div class="mapFake">
+              <div class="mapFake__inner">
+                <div class="mapFake__pin"></div>
+                <div class="mapFake__txt" data-i18n="map_txt">Ереван</div>
+                <div class="mapFake__sub" data-i18n="map_sub">Здесь можно вставить Google Maps позже</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div>© <span id="year"></span> MasterBeton.am</div>
+          <a href="#top" class="footer__link" data-i18n="to_top">Наверх</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="requestModal">
+    <form method="dialog" class="modal__inner" id="modalForm">
+      <div class="modal__head">
+        <h3 class="modal__title" data-i18n="m_title">Оставить заявку</h3>
+        <button class="iconbtn" value="cancel" aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="modal__grid">
+        <div class="form__row">
+          <label class="label" for="m_name" data-i18n="f_name">Имя</label>
+          <input class="input" id="m_name" name="name" type="text" placeholder="Арсен" />
+        </div>
+        <div class="form__row">
+          <label class="label" for="m_area" data-i18n="f_area">Площадь (м²)</label>
+          <input class="input" id="m_area" name="area" type="number" min="1" placeholder="120" />
+        </div>
+        <div class="form__row">
+          <label class="label" for="m_thickness" data-i18n="f_thick">Толщина (см)</label>
+          <input class="input" id="m_thickness" name="thickness" type="number" min="1" placeholder="5" />
+        </div>
+        <div class="form__row">
+          <label class="label" for="m_msg" data-i18n="f_msg">Комментарий</label>
+          <textarea class="textarea" id="m_msg" name="msg" rows="3" placeholder="Адрес, сроки, тип объекта"></textarea>
+        </div>
+      </div>
+
+      <div class="modal__actions">
+        <button class="btn btn--primary" id="sendModal" value="default" data-i18n="m_send">Отправить</button>
+        <button class="btn btn--ghost" value="cancel" data-i18n="m_cancel">Отмена</button>
+      </div>
+      <p class="form__small" data-i18n="m_small">Сейчас откроется письмо (mailto). Email замените позже в script.js.</p>
+    </form>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="iconbtn lightbox__close" id="closeLightbox" aria-label="Close">✕</button>
+    <img id="lightboxImg" alt="Preview" />
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
